@@ -1,17 +1,25 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.fvue233.vkbc.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "package": "com.moigferdsrte.vkbc.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "vkbc.refmap.json",
   "mixins": [
-    "BarCabinetBlockMixin",
-    "DrinkBlockItemAccessor",
     "BarCabinetBlockEntityRenderMixin",
-    "PressingTubBlockEntityMixin",
+    "BarCabinetBlockMixin",
     "BarrelBlockEntityMixin",
-    "GrapevinePotBlockMixin"
+    "BarrelRecipeSerializerMixin",
+    "DrinkBlockItemAccessor",
+    "GrapevinePotBlockMixin",
+    "PressingTubBlockEntityMixin"
+  ],
+  "client": [
+    "client.WineCompatRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
   }
 }
